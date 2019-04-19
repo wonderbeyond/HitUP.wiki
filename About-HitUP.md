@@ -2,4 +2,5 @@
 - [HitUP First Recommendation on V2EX](https://www.v2ex.com/t/537982)
 - [HitUP Introduces One-line Tips](https://www.v2ex.com/t/550206)
 - [HitUP Introduces Dark Theme](https://www.v2ex.com/t/556887)
-- https://github.com/zhaoolee/ChromeAppHeroes/issues/9
+- [Recommendation to zhaoolee/ChromeAppHeroes](https://github.com/zhaoolee/ChromeAppHeroes/issues/9)
+- [Recommendation to 521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub/issues/559)
