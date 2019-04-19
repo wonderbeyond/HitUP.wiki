@@ -1,0 +1,5 @@
+- [HitUP at Chrome Web Store](https://chrome.google.com/webstore/detail/hitup/eiokaohkigpbonodjcbjpecbnccijkjb)
+- [HitUP First Recommendation on V2EX](https://www.v2ex.com/t/537982)
+- [HitUP Introduces One-line Tips](https://www.v2ex.com/t/550206)
+- [HitUP Introduces Dark Theme](https://www.v2ex.com/t/556887)
+- https://github.com/zhaoolee/ChromeAppHeroes/issues/9
