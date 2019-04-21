@@ -1,5 +1,7 @@
 - [HitUP at Chrome Web Store](https://chrome.google.com/webstore/detail/hitup/eiokaohkigpbonodjcbjpecbnccijkjb)
+- [HitUP Recommendation on Product Hunt](https://www.producthunt.com/posts/hitup)
 - [HitUP First Recommendation on V2EX](https://www.v2ex.com/t/537982)
+- [HitUP First Recommendation on 掘金](https://juejin.im/pin/5c7508e151882539d1b80bac)
 - [HitUP Introduces One-line Tips](https://www.v2ex.com/t/550206)
 - [HitUP Introduces Dark Theme](https://www.v2ex.com/t/556887)
 - [Recommendation to zhaoolee/ChromeAppHeroes](https://github.com/zhaoolee/ChromeAppHeroes/issues/9)
