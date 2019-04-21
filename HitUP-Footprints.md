@@ -6,4 +6,5 @@
 - [HitUP Introduces Dark Theme](https://www.v2ex.com/t/556887)
 - [Recommendation to zhaoolee/ChromeAppHeroes](https://github.com/zhaoolee/ChromeAppHeroes/issues/9)
 - [Recommendation to 521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub/issues/559)
+- [Recommendation to 521xueweihan/HelloGitHub (again)](https://github.com/521xueweihan/HelloGitHub/issues/560)
 - [Projects using github-trending-api](https://github.com/huchenme/github-trending-api#projects-using-github-trending-api)
