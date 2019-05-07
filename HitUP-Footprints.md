@@ -13,3 +13,4 @@
 ## Non-official posts
 
 - https://steemit.com/steemhunt/@mehdicrypto/hitup-top-things-in-new-tab-including-github-trending-projects
+- https://zhaoolee.gitbooks.io/chrome/content/
