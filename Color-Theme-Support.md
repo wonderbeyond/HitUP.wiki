@@ -1,7 +1,7 @@
 HitUP introduced dark theme (night mode) support since `v4.7.0`. And then have multiple color themes support.
 
 ### The shy button for quickly toggle Light/Dark mode
-<img width="45%" alt="toggle dark/light theme"  src="https://raw.githubusercontent.com/wonderbeyond/HitUP/master/screenshots/toggle-dark-theme.png" />
+<img alt="toggle dark/light theme"  src="https://raw.githubusercontent.com/wonderbeyond/HitUP/master/screenshots/toggle-dark-theme.png" />
 
 ### Open sidebar and select a color theme
 <img alt="open sidebar" src="https://raw.githubusercontent.com/wonderbeyond/HitUP/master/screenshots/open-sidebar-menu.png" />
