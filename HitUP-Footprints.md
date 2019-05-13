@@ -9,6 +9,7 @@
 - [Recommendation to 521xueweihan/HelloGitHub (again)](https://github.com/521xueweihan/HelloGitHub/issues/560)
 - [Projects using github-trending-api](https://github.com/huchenme/github-trending-api#projects-using-github-trending-api)
 - [Patreon page](https://www.patreon.com/wonderbeyond)
+- https://5ideasaday.slack.com/messages/C9B0UAZ7Y/
 
 ## Non-official posts
 
